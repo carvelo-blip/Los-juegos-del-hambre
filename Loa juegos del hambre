@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Juegos del Hambre</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Los Juegos del Hambre</h1>
+            <img src="Los-juegos-del-hambre.webp" width="500" height="500" alt="Póster Principal" class="img-main">
+            <p>Los Juegos del Hambre son un "reality show" a muerte organizado por el Capitolio de Panem. Cada año, 24 jóvenes de los distritos son obligados a luchar en una arena hasta que solo quede un sobreviviente, funcionando como un castigo político y un espectáculo televisado para demostrar el control absoluto del gobierno.</p>
+        </header>
+        
+        <hr>
+
+        <section>
+            <h2>El Surgimiento de Panem: Cenizas y Poder</h2>
+            <p>Tras el colapso de la civilización moderna, surgió Panem, una nación dividida en 12 distritos bajo el puño de hierro del Capitolio. Esta estructura social no solo define la geografía del mundo de Suzanne Collins, sino que establece la tensión constante entre la opulencia tecnológica de la capital y la lucha por la supervivencia en los distritos. Entender este contexto es fundamental para comprender por qué la rebelión era, tarde o temprano, inevitable.</p>
+        </section>
+        
+        <hr>
+
+        <section>
+            <h2>Los Juegos: El Espectáculo del Miedo</h2>
+            <p>Anualmente, el Capitolio organiza "Los Juegos del Hambre" como un recordatorio del fracaso de la primera rebelión (los Días Oscuros). Veinticuatro jóvenes son seleccionados para luchar a muerte en una arena diseñada para el entretenimiento de las masas. Más que una simple competencia de supervivencia, los Juegos funcionan como una herramienta política de control psicológico, donde la esperanza se dosifica cuidadosamente para mantener a la población sumisa.</p>
+            <img src="images.jpg" width="300" height="300" alt="La Arena">
+        </section>
+        
+        <hr>
+
+        <section>
+            <h2>Katniss Everdeen: La Chispa de la Revolución</h2>
+            <p>Lo que comenzó como un acto de amor sacrificial —el voluntariado de Katniss para salvar a su hermana— terminó convirtiéndose en el símbolo de la resistencia. El Sinsajo no es solo un ave, es la representación de que el sistema puede ser desafiado. A través de su evolución, desde una cazadora del Distrito 12 hasta la cara de la guerra civil, exploramos temas de trauma, integridad y el costo humano de la libertad.</p>
+            <img src="imagess (1).jpg" width="300" height="300" alt="Katniss Everdeen">
+        </section>
+        
+        <hr>
+
+        <section>
+            <h2>Legado y Crítica: El Reflejo de Nuestra Sociedad</h2>
+            <p>Más allá de la ficción, la saga invita a una reflexión profunda sobre la telerrealidad, la desensibilización ante la violencia y la desigualdad económica en nuestro propio mundo. Los Juegos del Hambre han trascendido el papel y la pantalla para convertirse en un referente cultural sobre la vigilancia estatal y la importancia de la voz juvenil en el cambio social. No es solo una historia de supervivencia, es una advertencia sobre hacia dónde podemos ir.</p>
+            <img src="imagenn.jpg" width="300" height="300" alt="Simbolismo">
+        </section>
+
+        <hr>
+
+        <section>
+            <a href="https://los-juegos-del-hambre.fandom.com/wiki/Los_Juegos_del_Hambre">Para saber más de los Juegos del hambre entra aquí</a>
+        </section>
+    </div>
+
+</body>
+</html>
